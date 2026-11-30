@@ -1,9 +1,9 @@
 # Rapporto sui dati della mappa
 
-- Mappa OpenStreetMap del: **2026-10-19T01:57:44Z**
-- Numeri civici del Comune aggiornati al: **20260928**
+- Mappa OpenStreetMap del: **2026-11-29T01:57:04Z**
+- Numeri civici del Comune aggiornati al: **20261027**
 - Zona: zona: filovia 90/91 + 150 m; strade fino a 500 m; regole: scooter 125cc = motorcycle (moped ignorato); 145 vie corrette con le regole del Comune
-- 16104 vie, 18338 tratti, 872 divieti di svolta, 27247 civici, 14556 luoghi di interesse
+- 16123 vie, 18384 tratti, 871 divieti di svolta, 27258 civici, 14651 luoghi di interesse
 
 ## ⚠️ Disaccordi nuovi con il Comune
 
@@ -106,14 +106,14 @@ Dove OpenStreetMap e il Comune non sono d'accordo su chi può passare. Le linee 
 - [Viale Comizi di Lione](https://www.openstreetmap.org/way/114713671) (182 m)
 - [Sopraelevata Monte Ceneri](https://www.openstreetmap.org/way/870882747) (180 m)
 - [Via Giuseppe Lagrange](https://www.openstreetmap.org/way/4604816) (176 m)
+- [Cavalcavia Renato Serra](https://www.openstreetmap.org/way/48426029) (175 m)
 - [Via Benedetto Marcello](https://www.openstreetmap.org/way/19786390) (174 m)
 - [Via Benedetto Marcello](https://www.openstreetmap.org/way/268591347) (172 m)
 - [Via Filippo Argelati](https://www.openstreetmap.org/way/30644507) (170 m)
 - [Via Giulio Romano](https://www.openstreetmap.org/way/264568117) (169 m)
-- [Cavalcavia Renato Serra](https://www.openstreetmap.org/way/365302795) (167 m)
+- [Cavalcavia Renato Serra](https://www.openstreetmap.org/way/365302795) (168 m)
 - [Corso San Gottardo](https://www.openstreetmap.org/way/183213444) (165 m)
 - [Ripa di Porta Ticinese](https://www.openstreetmap.org/way/183451617) (164 m)
-- [Cavalcavia Renato Serra](https://www.openstreetmap.org/way/48426029) (164 m)
 - [Via Mario Fusetti](https://www.openstreetmap.org/way/4604787) (164 m)
 - [Viale Malta](https://www.openstreetmap.org/way/274992003) (160 m)
 - [Via Luigi Cagnola](https://www.openstreetmap.org/way/168742793) (156 m)
@@ -146,19 +146,29 @@ La rete principale percorribile in scooter copre il **94.5%** dei tratti. Il res
 - [Via Nicolò Tartaglia](https://www.openstreetmap.org/way/290058036) (243 m)
 - [Largo Arturo Toscanini](https://www.openstreetmap.org/way/274980275) (238 m)
 - [Largo Francesco Richini](https://www.openstreetmap.org/way/1491107212) (223 m)
+- [Viale Federico Caprilli](https://www.openstreetmap.org/way/369244036) (221 m)
 - [Piazzale Veronica Gambara](https://www.openstreetmap.org/way/269035960) (216 m)
 - [Via Abramo Lincoln](https://www.openstreetmap.org/way/42026982) (211 m)
 - [Via Romualdo Bonfadini](https://www.openstreetmap.org/way/443076563) (209 m)
 - [Via Carlo Cafiero](https://www.openstreetmap.org/way/25527128) (208 m)
 - [Via Enrico Gonzales](https://www.openstreetmap.org/way/265864426) (201 m)
 - [Viale Alcide De Gasperi](https://www.openstreetmap.org/way/4524740) (191 m)
-- [Via Angelo Fumagalli](https://www.openstreetmap.org/way/24870150) (186 m)
 
 ## 5. Differenze con la mappa usata finora
 
-- Vie nuove (non c'erano): 0; vie sparite: 0
-- Vie in cui cambia il permesso per lo scooter: **0**
+- Vie nuove (non c'erano): 33; vie sparite: 14
+- Vie in cui cambia il permesso per lo scooter: **10**
 
 | Via | Metri | Prima | Adesso |
 |---|---|---|---|
+| [Via Alessandro Algardi](https://www.openstreetmap.org/way/48426121) | 190 | senso unico | doppio senso |
+| [Via Valsugana](https://www.openstreetmap.org/way/264612123) | 140 | doppio senso | senso unico |
+| [Via Sannio](https://www.openstreetmap.org/way/263638829) | 114 | senso unico | doppio senso |
+| [Via Franchino Gaffurio](https://www.openstreetmap.org/way/268590272) | 106 | senso unico | doppio senso |
+| [strada senza nome](https://www.openstreetmap.org/way/405169243) | 33 | doppio senso (solo destinatari) | senso unico (solo destinatari) |
+| [strada senza nome](https://www.openstreetmap.org/way/570474224) | 26 | doppio senso (solo destinatari) | senso unico (solo destinatari) |
+| [strada senza nome](https://www.openstreetmap.org/way/570474225) | 22 | doppio senso (solo destinatari) | senso unico (solo destinatari) |
+| [Via Pietro Colletta](https://www.openstreetmap.org/way/240284860) | 22 | senso unico | doppio senso |
+| [strada senza nome](https://www.openstreetmap.org/way/684945645) | 11 | doppio senso | senso unico |
+| [strada senza nome](https://www.openstreetmap.org/way/684945646) | 10 | doppio senso | senso unico |
 
